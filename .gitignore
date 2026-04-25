@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.local
+*.env
+
+# Wiz output — contains real vulnerability data from your tenant
+wiz-output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
